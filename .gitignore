@@ -3,7 +3,6 @@
 thumbnailer
 
 # Generated thumbnails
-*.png
 output/
 
 # Local test media

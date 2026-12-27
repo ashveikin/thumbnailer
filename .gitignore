@@ -1,0 +1,10 @@
+# Build artifacts
+*.o
+thumbnailer
+
+# Generated thumbnails
+*.png
+output/
+
+# Local test media
+test-media/

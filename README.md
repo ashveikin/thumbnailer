@@ -14,7 +14,7 @@ Most of the code was copied from this [guide](https://github.com/leandromoreira/
 
 ## Showcase
 
-TODO: add files later
+![Showcase](./showcase.png)
 
 ## Dependencies
 

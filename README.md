@@ -4,7 +4,7 @@ Generate PNG thumbnails for media using FFmpeg libraries and OpenSSL.
 This project copies the functionality of `libgnome-desktop` thumbnailing library used in different file managers, like for example default file manager in linux mint Nemo.
 
 The purpose of this project is to learn how to integrate FFmpeg into my own program and use FFmpeg as a library and not a CLI tool.
-Most of the code was copied from this [guide](https://github.com/leandromoreira/ffmpeg-libav-tutorial/tree/master) chapter 0.
+I used this [guide](https://github.com/leandromoreira/ffmpeg-libav-tutorial/tree/master) chapter 0 for reference.
 
 ## Functionality
 

@@ -15,6 +15,7 @@ Most of the code was copied from this [guide](https://github.com/leandromoreira/
 ## Showcase
 
 This is how generated output looks like:
+
 ![Showcase](./showcase.png)
 
 ## Dependencies
